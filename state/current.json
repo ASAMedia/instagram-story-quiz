@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-11-29",
-  "round": 83,
-  "post_id": "17866442776168673",
-  "media_id": "17866442776168673",
-  "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/624951663_18328268278168673_6434961450762997094_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=S7FsRiSErwMQ7kNvwHvr_1K&_nc_oc=AdpbFnx4VO5R9Ack1ozRxYMR7PzAW3dkTkNARpVR2wrKgwpHd_cVqsv2deFA1MbO7XM&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=BVV5sakTYsra9dsxGvg4fw&_nc_tpa=Q5bMBQLjAUt6RCuCLyVOkgksiOdBoOBY7l79blpXzMKpvTEgAMAu97OHqe_IovVo5pqhY3q3DyQoOsRW&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVgdZWOeWlSqjJIE1JaieYfwwk3xL1ugYLkcU_dzgzLLA&oe=6B121E19",
-  "permalink": "https://www.instagram.com/p/BXqxpEGDYD8/",
-  "timestamp": "2017-08-11T21:20:11+0000",
-  "caption": "MAKE WALLS TALK! \n#geniusloci #geniuslociweimar2017 \n#lineart #4k #lumix #chiaroscuro #desilence #weimar",
-  "place": "Lucas-Cranach-Haus",
-  "crop_box": [
-    135,
-    201,
-    570,
-    541
-  ],
-  "question_image": "2026-11-29-question.jpg",
-  "question_story_id": "18090030377686791",
-  "question_published_at": "2026-11-29T15:26:24+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-11-29-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-11-29",
+    "round": 83,
+    "post_id": "17866442776168673",
+    "media_id": "17866442776168673",
+    "media_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/624951663_18328268278168673_6434961450762997094_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=S7FsRiSErwMQ7kNvwHvr_1K&_nc_oc=AdpbFnx4VO5R9Ack1ozRxYMR7PzAW3dkTkNARpVR2wrKgwpHd_cVqsv2deFA1MbO7XM&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=BVV5sakTYsra9dsxGvg4fw&_nc_tpa=Q5bMBQLjAUt6RCuCLyVOkgksiOdBoOBY7l79blpXzMKpvTEgAMAu97OHqe_IovVo5pqhY3q3DyQoOsRW&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVgdZWOeWlSqjJIE1JaieYfwwk3xL1ugYLkcU_dzgzLLA&oe=6B121E19",
+    "permalink": "https://www.instagram.com/p/BXqxpEGDYD8/",
+    "timestamp": "2017-08-11T21:20:11+0000",
+    "caption": "MAKE WALLS TALK! \n#geniusloci #geniuslociweimar2017 \n#lineart #4k #lumix #chiaroscuro #desilence #weimar",
+    "place": "Lucas-Cranach-Haus",
+    "crop_box": [
+      135,
+      201,
+      570,
+      541
+    ],
+    "question_image": "2026-11-29-question.jpg",
+    "question_story_id": "18090030377686791",
+    "question_published_at": "2026-11-29T15:26:24+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-11-29-reveal.jpg",
+    "reveal_story_id": "18614059825066030"
+  }
 }
