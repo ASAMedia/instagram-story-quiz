@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-11-30",
-  "round": 84,
-  "post_id": "17904083258124221",
-  "media_id": "17904083258124221",
-  "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/622509737_18071465741124221_5014983646453916960_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iv16qumCZAYQ7kNvwHvYsoD&_nc_oc=AdrFIbT8zfUrMD0M9OW6lFWQz1c04syoYa9mxqWQjrwQOkXBLnGjBC1s7G37vfX8vz0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=EHOvDjtTB9u0UN6-mnjVNg&_nc_tpa=Q5bMBQKrTW-b71axBHHvnHaOXOc8gxs_lHS6yA6Uoi3-cBfrvN1Oti0l2MvdhhDto6sVeeOcgA2H4cE5&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUEbk8iDTsd_qp2qS9huobAKncnJfhdaIDmpN1j46yPMw&oe=6B13A49E",
-  "permalink": "https://www.instagram.com/p/CVSPJu_DnI5/",
-  "timestamp": "2021-10-21T09:03:29+0000",
-  "caption": "*\n#seekirchl #seekirchlseefeld #kirche #glaubeandich #österreichurlaub #wandernmachtglücklich #tirol #almen #wanderlust #bergsteigen #seefeld #alpen  #outdoorphotography #bewölkt #berglandschaft  #seefeldintirol #olympiaregionseefeld #naturerleben #wanderweg #grenzenlos  #felsmassiv #wolkenformation",
-  "place": "Seekirche",
-  "crop_box": [
-    555,
-    999,
-    1176,
-    1485
-  ],
-  "question_image": "2026-11-30-question.jpg",
-  "question_story_id": "17915407056580621",
-  "question_published_at": "2026-11-30T18:59:10+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-11-30-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-11-30",
+    "round": 84,
+    "post_id": "17904083258124221",
+    "media_id": "17904083258124221",
+    "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/622509737_18071465741124221_5014983646453916960_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iv16qumCZAYQ7kNvwHvYsoD&_nc_oc=AdrFIbT8zfUrMD0M9OW6lFWQz1c04syoYa9mxqWQjrwQOkXBLnGjBC1s7G37vfX8vz0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=EHOvDjtTB9u0UN6-mnjVNg&_nc_tpa=Q5bMBQKrTW-b71axBHHvnHaOXOc8gxs_lHS6yA6Uoi3-cBfrvN1Oti0l2MvdhhDto6sVeeOcgA2H4cE5&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUEbk8iDTsd_qp2qS9huobAKncnJfhdaIDmpN1j46yPMw&oe=6B13A49E",
+    "permalink": "https://www.instagram.com/p/CVSPJu_DnI5/",
+    "timestamp": "2021-10-21T09:03:29+0000",
+    "caption": "*\n#seekirchl #seekirchlseefeld #kirche #glaubeandich #österreichurlaub #wandernmachtglücklich #tirol #almen #wanderlust #bergsteigen #seefeld #alpen  #outdoorphotography #bewölkt #berglandschaft  #seefeldintirol #olympiaregionseefeld #naturerleben #wanderweg #grenzenlos  #felsmassiv #wolkenformation",
+    "place": "Seekirche",
+    "crop_box": [
+      555,
+      999,
+      1176,
+      1485
+    ],
+    "question_image": "2026-11-30-question.jpg",
+    "question_story_id": "17915407056580621",
+    "question_published_at": "2026-11-30T18:59:10+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-11-30-reveal.jpg",
+    "reveal_story_id": "18086976575352407"
+  }
 }
