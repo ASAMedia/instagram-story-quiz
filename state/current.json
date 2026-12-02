@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-01",
-  "round": 85,
-  "post_id": "17903850703101340",
-  "media_id": "17903850703101340",
-  "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/630159176_18448918099101340_4113221837007422920_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=43RvjjYNSLwQ7kNvwH9G3sY&_nc_oc=Adqb3SjMYLqJzrTsSaCYSeVcYBP4hikamq6HM9VfRXUuSBBZKEYSL01DWrtMZwkuZ0E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=WFLNYnmJjARwvs2AKGREaQ&_nc_tpa=Q5bMBQK1gpjTv4ZHdklGqQWupI-0c5LOfd001GtnPNLd2jbz1q3LqOxQ8hkJpNfPEvaRbEGJ0dHbbNeO&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVH6K-rJr5UtuFa_m4_xtnfd9WVy6uqsMzeJRIXlxge0Q&oe=6B14559A",
-  "permalink": "https://www.instagram.com/p/BdirMNyDfeI/",
-  "timestamp": "2018-01-04T20:58:16+0000",
-  "caption": "\"Even though the future seems far away, it is actually beginning right now.\"\n~Mattie Stepanek\n\n#pertisau #achensee #skiing #winter #lifequotes #mattiestepanek #future #tirol #oneplus #oneplusone #unedited",
-  "place": "Pertisau, Tirol, Austria",
-  "crop_box": [
-    322,
-    432,
-    724,
-    746
-  ],
-  "question_image": "2026-12-01-question.jpg",
-  "question_story_id": "18176690392458300",
-  "question_published_at": "2026-12-01T08:56:20+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-01-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-01",
+    "round": 85,
+    "post_id": "17903850703101340",
+    "media_id": "17903850703101340",
+    "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/630159176_18448918099101340_4113221837007422920_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=43RvjjYNSLwQ7kNvwH9G3sY&_nc_oc=Adqb3SjMYLqJzrTsSaCYSeVcYBP4hikamq6HM9VfRXUuSBBZKEYSL01DWrtMZwkuZ0E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=WFLNYnmJjARwvs2AKGREaQ&_nc_tpa=Q5bMBQK1gpjTv4ZHdklGqQWupI-0c5LOfd001GtnPNLd2jbz1q3LqOxQ8hkJpNfPEvaRbEGJ0dHbbNeO&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVH6K-rJr5UtuFa_m4_xtnfd9WVy6uqsMzeJRIXlxge0Q&oe=6B14559A",
+    "permalink": "https://www.instagram.com/p/BdirMNyDfeI/",
+    "timestamp": "2018-01-04T20:58:16+0000",
+    "caption": "\"Even though the future seems far away, it is actually beginning right now.\"\n~Mattie Stepanek\n\n#pertisau #achensee #skiing #winter #lifequotes #mattiestepanek #future #tirol #oneplus #oneplusone #unedited",
+    "place": "Pertisau, Tirol, Austria",
+    "crop_box": [
+      322,
+      432,
+      724,
+      746
+    ],
+    "question_image": "2026-12-01-question.jpg",
+    "question_story_id": "18176690392458300",
+    "question_published_at": "2026-12-01T08:56:20+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-01-reveal.jpg",
+    "reveal_story_id": "18042887762847026"
+  }
 }
