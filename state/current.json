@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-03",
-  "round": 87,
-  "post_id": "17953655269538225",
-  "media_id": "17953655269538225",
-  "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/621633046_18125878828538225_2494825229486545863_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MjcwMDM1Mjc1Mzc3NTg3MzMyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=MlzTf1aWu24Q7kNvwHptGcr&_nc_oc=Adqn9RiAFN79cPtXYQ9IftgVDGOFaXSmoIjhFL1YWcToYq5HHkqAVEJ17z5dGzxNhQk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=XU7snMC-SOZtC1zhFrVSUg&_nc_tpa=Q5bMBQKMI90s267UEZn7K2XUooHkxydHDtBLyYEHKd4kXDy6JXDCWyj1-uKBwO7wCkFZKKYbm4d9K6Pt&oh=00_AQWwXs9Cc8ssgW9C9h8CqLMLMCavisfjmIDnMYYUxbxRhg&oe=6B17B956",
-  "permalink": "https://www.instagram.com/p/CV5lIXBDw0t/",
-  "timestamp": "2021-11-05T15:45:55+0000",
-  "caption": "*\n\n#erfurtpetersberg #buga2021 #erfurt #erfurtcity #gartengestaltung #blumenliebe #schriftzug #gartenideen #entspannung #unterwegsimgarten #petersberg #egapark #throwback\n\n@buga2021 @erfurt_city @erfurt_erleben",
-  "place": "BUGA Erfurt 2021 Petersberg",
-  "crop_box": [
-    83,
-    342,
-    555,
-    711
-  ],
-  "question_image": "2026-12-03-question.jpg",
-  "question_story_id": "17989902981089303",
-  "question_published_at": "2026-12-03T20:08:48+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-03-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-03",
+    "round": 87,
+    "post_id": "17953655269538225",
+    "media_id": "17953655269538225",
+    "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/621633046_18125878828538225_2494825229486545863_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=MjcwMDM1Mjc1Mzc3NTg3MzMyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=MlzTf1aWu24Q7kNvwHptGcr&_nc_oc=Adqn9RiAFN79cPtXYQ9IftgVDGOFaXSmoIjhFL1YWcToYq5HHkqAVEJ17z5dGzxNhQk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=XU7snMC-SOZtC1zhFrVSUg&_nc_tpa=Q5bMBQKMI90s267UEZn7K2XUooHkxydHDtBLyYEHKd4kXDy6JXDCWyj1-uKBwO7wCkFZKKYbm4d9K6Pt&oh=00_AQWwXs9Cc8ssgW9C9h8CqLMLMCavisfjmIDnMYYUxbxRhg&oe=6B17B956",
+    "permalink": "https://www.instagram.com/p/CV5lIXBDw0t/",
+    "timestamp": "2021-11-05T15:45:55+0000",
+    "caption": "*\n\n#erfurtpetersberg #buga2021 #erfurt #erfurtcity #gartengestaltung #blumenliebe #schriftzug #gartenideen #entspannung #unterwegsimgarten #petersberg #egapark #throwback\n\n@buga2021 @erfurt_city @erfurt_erleben",
+    "place": "BUGA Erfurt 2021 Petersberg",
+    "crop_box": [
+      83,
+      342,
+      555,
+      711
+    ],
+    "question_image": "2026-12-03-question.jpg",
+    "question_story_id": "17989902981089303",
+    "question_published_at": "2026-12-03T20:08:48+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-03-reveal.jpg",
+    "reveal_story_id": "17900757567417677"
+  }
 }
