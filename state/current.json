@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-05",
-  "round": 89,
-  "post_id": "17902043522328287",
-  "media_id": "17970041590452622",
-  "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/654271954_18152668993452622_7924231424828734515_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MjY4MTk3MDU5NTI4NTI1MzQ3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=N6oF-Lt7Jp8Q7kNvwEnayrZ&_nc_oc=Ado3Hqyz-cI3KGvGz1N2B2NUDfCG64GZVrSD3Ny9S04EtqxnIa7GCJn-4DiOb9LK5-M&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=NPTi0wvt0C-wMKEJ-nhfug&_nc_tpa=Q5bMBQLKHrFOjELWs2O-NfbJukBz-pnN5na9i19OzEiCbBGAYIgTtyd0ub17gTUyDMNaiw-Z13fb7D2u&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXFJt5IYUbRSQBBWZwivXkDAbmleunTTGYyHEJfTO5tqA&oe=6B1A0195",
-  "permalink": "https://www.instagram.com/p/CU4Rg0BBLi6/",
-  "timestamp": "2021-10-11T07:03:51+0000",
-  "caption": "*\n\n#teufelsberg #teufelsbergberlin #teufelsberggraffiti #teufelsbergabhörstation#berlinerleben #grafikdesign  #kunst #unterwegsindeutschland #unterwegsinberlin #berlinbrandenburg #ostwest #berlin🇩🇪 #fotografie #kunstinberlin #lostplaces #urbex  #fantasy #versteckteorte #farbenfroh \n\n@teufelsberg.ber",
-  "place": "",
-  "crop_box": [
-    97,
-    792,
-    614,
-    1196
-  ],
-  "question_image": "2026-12-05-question.jpg",
-  "question_story_id": "17991545295086642",
-  "question_published_at": "2026-12-05T15:30:16+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-05-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-05",
+    "round": 89,
+    "post_id": "17902043522328287",
+    "media_id": "17970041590452622",
+    "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/654271954_18152668993452622_7924231424828734515_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MjY4MTk3MDU5NTI4NTI1MzQ3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=N6oF-Lt7Jp8Q7kNvwEnayrZ&_nc_oc=Ado3Hqyz-cI3KGvGz1N2B2NUDfCG64GZVrSD3Ny9S04EtqxnIa7GCJn-4DiOb9LK5-M&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=NPTi0wvt0C-wMKEJ-nhfug&_nc_tpa=Q5bMBQLKHrFOjELWs2O-NfbJukBz-pnN5na9i19OzEiCbBGAYIgTtyd0ub17gTUyDMNaiw-Z13fb7D2u&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXFJt5IYUbRSQBBWZwivXkDAbmleunTTGYyHEJfTO5tqA&oe=6B1A0195",
+    "permalink": "https://www.instagram.com/p/CU4Rg0BBLi6/",
+    "timestamp": "2021-10-11T07:03:51+0000",
+    "caption": "*\n\n#teufelsberg #teufelsbergberlin #teufelsberggraffiti #teufelsbergabhörstation#berlinerleben #grafikdesign  #kunst #unterwegsindeutschland #unterwegsinberlin #berlinbrandenburg #ostwest #berlin🇩🇪 #fotografie #kunstinberlin #lostplaces #urbex  #fantasy #versteckteorte #farbenfroh \n\n@teufelsberg.ber",
+    "place": "",
+    "crop_box": [
+      97,
+      792,
+      614,
+      1196
+    ],
+    "question_image": "2026-12-05-question.jpg",
+    "question_story_id": "17991545295086642",
+    "question_published_at": "2026-12-05T15:30:16+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-05-reveal.jpg",
+    "reveal_story_id": "18119324657145991"
+  }
 }
