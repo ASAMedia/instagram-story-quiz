@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-06",
-    "round": 90,
-    "post_id": "17914148438668459",
-    "media_id": "18225997450167966",
-    "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/669833868_18371807434167966_8081965530383693574_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzAwNDgzOTU5MjU4NDkwOTIwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=XqV-T2gaNN4Q7kNvwGswgsG&_nc_oc=Adpx4nj6ZUMemTvQzLm6SmGOjgbeJgtTQEGulCdQu8GeBYNwzK62pqq2H4btCNKE8jw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Lx7HMw4pOwC-tw2q0lD95g&_nc_tpa=Q5bMBQI8cpOfsCY4iK6mz2p3nI-Yn6za4GCI88vl05o53EsgGbNey-jy2xx6GKwF9GVhbQjxstF4m1YT&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUcd1SegFwQXZU2yt7oSOb6R9kNrm5T__IRKOJArssfgA&oe=6B1B4BA8",
-    "permalink": "https://www.instagram.com/p/CmzVbFeDcwl/",
-    "timestamp": "2022-12-30T18:26:55+0000",
-    "caption": "Schön ...\nAber waren sie schonmal in der @tanzwerkstatt.weimar\nZum Abschlussball mit einer kurzen Rumba Choreo und beim Tanzmärchen als technische Unterstützung mit dabei.",
-    "place": "Weimar",
-    "crop_box": [
-      335,
-      437,
-      910,
-      887
-    ],
-    "question_image": "2026-12-06-question.jpg",
-    "question_story_id": "17990831283108662",
-    "question_published_at": "2026-12-06T15:32:08+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-06-reveal.jpg",
-    "reveal_story_id": "18136602988703512"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-07",
+  "round": 91,
+  "post_id": "17926427888184092",
+  "media_id": "18288716296016996",
+  "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/662002508_18576667462016996_4820779280050259758_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MjgwMjU3MzYxMDk3NTA0OTQ0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=L4znQGEwAIUQ7kNvwFh5lUn&_nc_oc=AdoNLkpRdh6p1xcQzPE0fD3q2I5I4eivU2tQLk4dua9thcYce5TVndT_hwN6kS8umM8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=LaUW4jl8IdimrA6yfC-bZQ&_nc_tpa=Q5bMBQK2CTtEoOTgA11iCNL0k6-SWVpoJS_yBrHq7yC4RzTF7xbQxsSnp8oEKLw6Tzg8quABA4Q3muX1&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUoxxhCUFafmFw5K8KJCrKCMG7YdgHfebtluR4v3y7CJg&oe=6B1CE184",
+  "permalink": "https://www.instagram.com/p/Cbkvdr6DfNf/",
+  "timestamp": "2022-03-26T16:40:31+0000",
+  "caption": "Endloser Wald Teil 2 vom Ende der Drachenschlucht gesehen 🌲\n\nSwipe to see before and after ➡️\n\n#drachenschlucht #drachenschluchteisenach #eisenach_erleben #eisenacherleben #eisenachcity #wandern #waldvonoben #wald #thueringenentdecken #unterwegsinthüringen #unterwegsindernatur #naturerlebnis #wartbu",
+  "place": "Drachenschlucht",
+  "crop_box": [
+    457,
+    282,
+    1080,
+    769
+  ],
+  "question_image": "2026-12-07-question.jpg"
 }
