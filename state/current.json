@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-07",
-    "round": 91,
-    "post_id": "17926427888184092",
-    "media_id": "18288716296016996",
-    "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/662002508_18576667462016996_4820779280050259758_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MjgwMjU3MzYxMDk3NTA0OTQ0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=L4znQGEwAIUQ7kNvwFh5lUn&_nc_oc=AdoNLkpRdh6p1xcQzPE0fD3q2I5I4eivU2tQLk4dua9thcYce5TVndT_hwN6kS8umM8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=LaUW4jl8IdimrA6yfC-bZQ&_nc_tpa=Q5bMBQK2CTtEoOTgA11iCNL0k6-SWVpoJS_yBrHq7yC4RzTF7xbQxsSnp8oEKLw6Tzg8quABA4Q3muX1&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUoxxhCUFafmFw5K8KJCrKCMG7YdgHfebtluR4v3y7CJg&oe=6B1CE184",
-    "permalink": "https://www.instagram.com/p/Cbkvdr6DfNf/",
-    "timestamp": "2022-03-26T16:40:31+0000",
-    "caption": "Endloser Wald Teil 2 vom Ende der Drachenschlucht gesehen 🌲\n\nSwipe to see before and after ➡️\n\n#drachenschlucht #drachenschluchteisenach #eisenach_erleben #eisenacherleben #eisenachcity #wandern #waldvonoben #wald #thueringenentdecken #unterwegsinthüringen #unterwegsindernatur #naturerlebnis #wartbu",
-    "place": "Drachenschlucht",
-    "crop_box": [
-      457,
-      282,
-      1080,
-      769
-    ],
-    "question_image": "2026-12-07-question.jpg",
-    "question_story_id": "17899397373476611",
-    "question_published_at": "2026-12-07T19:02:17+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-07-reveal.jpg",
-    "reveal_story_id": "18657527938010091"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-08",
+  "round": 92,
+  "post_id": "17865903037121927",
+  "media_id": "17865903037121927",
+  "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/626415394_18408040915121927_6657313896929496087_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MTQ5NDkwNjE2NDQ1Nzk5NzI4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=yu41w4d1x6kQ7kNvwGiUBhA&_nc_oc=AdpyS7GMQOHFZMVlUW0wqiVkDO-8bJiBy4XknxFM3ou7ENwLqszwZEIw90yB9NG76DI&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=_McmgLTcfMxpjgn7lIXkmA&_nc_tpa=Q5bMBQKx29xFDmEQT9GNp_57RUxCrDnKw1oHCkwgeLYbKW43waNug8ixtcrR0TwOQzeF-_KKv3nsy7Mq&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWP__BQNBRVvzzK-_7VtLWr3aJ8nmuwXHoSbgthEFrf4g&oe=6B1E0E3F",
+  "permalink": "https://www.instagram.com/p/BS--Tx5D4Pj/",
+  "timestamp": "2017-04-17T10:58:43+0000",
+  "caption": "Try to hold up your world to make our world a better place. \n#world #merano #park #holduptheworld",
+  "place": "",
+  "crop_box": [
+    146,
+    5,
+    590,
+    352
+  ],
+  "question_image": "2026-12-08-question.jpg"
 }
