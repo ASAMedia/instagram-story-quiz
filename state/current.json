@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-08",
-    "round": 92,
-    "post_id": "17865903037121927",
-    "media_id": "17865903037121927",
-    "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/626415394_18408040915121927_6657313896929496087_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MTQ5NDkwNjE2NDQ1Nzk5NzI4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=yu41w4d1x6kQ7kNvwGiUBhA&_nc_oc=AdpyS7GMQOHFZMVlUW0wqiVkDO-8bJiBy4XknxFM3ou7ENwLqszwZEIw90yB9NG76DI&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=_McmgLTcfMxpjgn7lIXkmA&_nc_tpa=Q5bMBQKx29xFDmEQT9GNp_57RUxCrDnKw1oHCkwgeLYbKW43waNug8ixtcrR0TwOQzeF-_KKv3nsy7Mq&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWP__BQNBRVvzzK-_7VtLWr3aJ8nmuwXHoSbgthEFrf4g&oe=6B1E0E3F",
-    "permalink": "https://www.instagram.com/p/BS--Tx5D4Pj/",
-    "timestamp": "2017-04-17T10:58:43+0000",
-    "caption": "Try to hold up your world to make our world a better place. \n#world #merano #park #holduptheworld",
-    "place": "",
-    "crop_box": [
-      146,
-      5,
-      590,
-      352
-    ],
-    "question_image": "2026-12-08-question.jpg",
-    "question_story_id": "18431863972154831",
-    "question_published_at": "2026-12-08T18:05:25+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-08-reveal.jpg",
-    "reveal_story_id": "18115550969628678"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-09",
+  "round": 93,
+  "post_id": "17886881401034846",
+  "media_id": "17886881401034846",
+  "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/639724424_18564246700034846_2286830925688943431_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MTU0NzM1MDA3NzgzNDg3OTIwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=f8LbME3A9VgQ7kNvwGivkGA&_nc_oc=AdoGM4KbRE4QRyUHec02wVYR3CcuoBV6LHfgCbnxdXBar8rF0IC8nKAMtXKNwSSDnqM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=spXq4JP81bLRvVTC23Rl2g&_nc_tpa=Q5bMBQLUpcL7ZdP_b1E_P8uGle6ER1TPTcMEp2Kkx8DzfbWOkY_bS_rjb_THS6lGO_yD292J1wfFaF0B&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXnliVUSBBFB0CVRe8UMJe8xxDyUUO1IyPotsHuuIATSg&oe=6B1F92E9",
+  "permalink": "https://www.instagram.com/p/BV5SrKUhWDl/",
+  "timestamp": "2017-06-28T19:35:25+0000",
+  "caption": "O me, O life? \nAnswer\nThat you are here - that life exists and identity\nThat the powerful play goes on and you may contribute a verse. ~ W.W.\n#fotoseption #sunset #dusk",
+  "place": "Großschwabhausen",
+  "crop_box": [
+    328,
+    316,
+    911,
+    772
+  ],
+  "question_image": "2026-12-09-question.jpg"
 }
