@@ -1,5 +1,5 @@
 {
-  "stage": "question_published",
+  "stage": "reveal_prepared",
   "date": "2026-12-10",
   "round": 94,
   "post_id": "18172425736239139",
@@ -17,5 +17,10 @@
   ],
   "question_image": "2026-12-10-question.jpg",
   "question_story_id": "18123618107083626",
-  "question_published_at": "2026-12-10T08:14:11+0000"
+  "question_published_at": "2026-12-10T08:14:11+0000",
+  "answers": {
+    "total": 0,
+    "correct": 0
+  },
+  "reveal_image": "2026-12-10-reveal.jpg"
 }
