@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-10",
-    "round": 94,
-    "post_id": "18172425736239139",
-    "media_id": "18045603229354358",
-    "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/654312859_18199014349354358_8177057605861295395_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mjg5MDc0ODY2MTEyOTQ5MDMwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=FJhS45BmYbgQ7kNvwHEj1Gw&_nc_oc=Adqt5B_9y15UGKZK0SrpoAOc0sN-W9f-y0VDv2ZImNRhMXmgfHriOflyBzIKNxUEqFc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=SVeR2BWYr_rqKsgGfukRNg&_nc_tpa=Q5bMBQIXp_ovweMkz95H7MAbhlkhVH87_og7JEa1KTr8810Hs2EGkPaIXqvAMirs_oiBaP3IMSKN61fj&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWwxCEYtd15x18e84bHqj1RVZWJsw0TYCotrujje0yelA&oe=6B201E64",
-    "permalink": "https://www.instagram.com/p/CgeAJifD24p/",
-    "timestamp": "2022-07-26T08:28:36+0000",
-    "caption": "02.07.2022 - Sommerball der Tanzschule Näder\n\n#abschlussball #sommerball #tanzentanzentanzen #jenaundumgebung #volkshaus",
-    "place": "Volkshaus Jena",
-    "crop_box": [
-      527,
-      425,
-      1215,
-      963
-    ],
-    "question_image": "2026-12-10-question.jpg",
-    "question_story_id": "18123618107083626",
-    "question_published_at": "2026-12-10T08:14:11+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-10-reveal.jpg",
-    "reveal_story_id": "18613336633069801"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-11",
+  "round": 95,
+  "post_id": "18236354101111902",
+  "media_id": "17875694831642492",
+  "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/651499114_18021380162642492_3171616665825741025_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mjg0NDQ4NTAxODAyMDg4Mzg1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=mTUSWD4xk6AQ7kNvwFx77hw&_nc_oc=AdpS0qtyU9bw9pwIVESqgk-5o1loIHo9Wzq6K_XvNo1iI834Ue-NfGQ_hQ2YFbiniA4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=x9QTJ-UOWdqtitUub54EuA&_nc_tpa=Q5bMBQKI8PSKgVTfbkNlQjAXTbOVUcdNt9V8h5INA9g3FXd6EL5v700h8-uvnoCZYDbr4ZPg_f6Wnskq&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU_FkexN_R1FrTSYy4tjqJAt-YEQwnJf24SpDOo1aLQng&oe=6B218783",
+  "permalink": "https://www.instagram.com/p/Cd5pA84jLln/",
+  "timestamp": "2022-05-23T12:31:00+0000",
+  "caption": "Überreste einer Russischen Kaserne aus DDR Zeiten 3/3\n\nSeit 1992 ist das Gelände als Denkmal ausgewiesen. Der Flugplatz Nohra e. V. informiert über Projekte und Geschichtliche Entwicklungen.\nwww.flugplatz-nohra.de\n\n#ehemaligekaserne #flugplatz #kaserne #russischekaserne #russischezeitung #ddrgeschic",
+  "place": "Nohra (bei Weimar)",
+  "crop_box": [
+    844,
+    152,
+    1341,
+    540
+  ],
+  "question_image": "2026-12-11-question.jpg"
 }
