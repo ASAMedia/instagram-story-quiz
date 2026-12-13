@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-12",
-    "round": 96,
-    "post_id": "17873921128171429",
-    "media_id": "17873921128171429",
-    "media_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/626820973_18328555702171429_3484258711805468393_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MTYyMTg2NDI0NDk5ODY5ODgxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=YYpjOBjJ3GQQ7kNvwFNXu0Y&_nc_oc=Adp3erORDRGARmegaqCWA8l2IcUKZhQzceDYYPJ_TdaTLFkQ77ZAMHQ_CR-B17q-Yc8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=RJ5NjRbYoHcUf61Xu7gurw&_nc_tpa=Q5bMBQJY5T9JTeWwJvk9NFaAaLP3BM5z33j_6yWiFuMDDFsGpa6Dnzlw1FYH2bt1b0TkU7NGOuhAyX12&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXBe0-qKzbhroBJQT23SNs2Bkh7T_T0qapAMtC64QO71Q&oe=6B22F7A2",
-    "permalink": "https://www.instagram.com/p/BaCBPAVDfc-/",
-    "timestamp": "2017-10-09T15:01:46+0000",
-    "caption": "\"Freedom of thought is best promoted by the gradual illumination of men’s minds which follows from the advance of science.\"\n~Charles Darwin\n\n#naturalhistorymuseum #london #whale #theoryofevolution #charlesdarwin #travelgram #traveling #panasonic #lumixg70 #ultrahd #uhd",
-    "place": "Natural History Museum, London",
-    "crop_box": [
-      457,
-      53,
-      781,
-      306
-    ],
-    "question_image": "2026-12-12-question.jpg",
-    "question_story_id": "18487339930119318",
-    "question_published_at": "2026-12-12T10:05:34+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-12-reveal.jpg",
-    "reveal_story_id": "18150442078590698"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-13",
+  "round": 97,
+  "post_id": "17913114829103841",
+  "media_id": "17913114829103841",
+  "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/626208919_18450190042103841_8797731190587756176_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MTcxOTExMjkwMTIxMjQyMjc2Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=O9I_NKxznGMQ7kNvwFjXdcT&_nc_oc=AdqI6W1tuq8xOMHom0kf3-8abEUs_9MK_hHtPvspT2ywkkoFz1O5rwPsmeiKKoWp2Hs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=ub-OFG3K9KcEdLMkFHgXIA&_nc_tpa=Q5bMBQK42_plcD1ziYXInWFAYSQctN7Zl-kdnDbjtof9YN6hA6ATGon1pUnRfG8l3EQ23ASj6Ji07oFx&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUPijzbQ2Sn7HASftx1e38vjncfCaW1FtVpLSfyL9Wojw&oe=6B2428C4",
+  "permalink": "https://www.instagram.com/p/BfbhBNNjsJq/",
+  "timestamp": "2018-02-20T19:17:29+0000",
+  "caption": "\"Setting a goal is not the main thing. It is deciding how you will go about achieving it and staying with that plan.\" ~Tom Landry\n\n#gitschberg #jochtal #dolomitisuperski #vals #riodipusteria #southtirol #altoadige #winter #skiing #lifequotes #oneplus #oneplusone #uhd",
+  "place": "",
+  "crop_box": [
+    211,
+    257,
+    512,
+    492
+  ],
+  "question_image": "2026-12-13-question.jpg"
 }
