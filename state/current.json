@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-15",
-  "round": 99,
-  "post_id": "17948737478411889",
-  "media_id": "17976769369958799",
-  "media_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/655768875_18087398071958799_7787372988267046898_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzA2MzY3NTE0MjUxMDkwNDMyNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=tPYnuy4FjgEQ7kNvwEA1Nng&_nc_oc=AdpkTA-wGbujCJMyvOUlRMtLmksVpLzgUFm02KBL7ZvCFXi6ApAxjZ_YvTiDKRI9VVY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=ysWdEw9DCccq0-B-W70eGA&_nc_tpa=Q5bMBQIiiHTEN460OCOu65x5fxf9KTHczsNZTYRs-zIDDp7KUz1NbuTJBLNF569CUIT1EKVuaD32EZGQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWDf-ef7uy5peni7ezk9l1x16atD-mncgFU57zZDzeOag&oe=6B2735AA",
-  "permalink": "https://www.instagram.com/p/CqEXFDWjP7W/",
-  "timestamp": "2023-03-21T22:42:39+0000",
-  "caption": "Im größten Skigebiet Aineck/Katschberg testeten wir die wohl längste Abfahrt der Alpen dir A1.\nSie lässt mit einer Länge von 5,6 km und einer Höhendifferenz von rund 1.100 m die Waden brennen, bietet aber auch Spaß bei einer unfairen Fahrtdauer von 10-15Min.\n16.02.2023\n\n#aineck #lungau #salzburgerla",
-  "place": "Katschberg/Katschberg-Aineck",
-  "crop_box": [
-    231,
-    590,
-    753,
-    998
-  ],
-  "question_image": "2026-12-15-question.jpg",
-  "question_story_id": "18138410755707817",
-  "question_published_at": "2026-12-15T14:38:34+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-15-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-15",
+    "round": 99,
+    "post_id": "17948737478411889",
+    "media_id": "17976769369958799",
+    "media_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/655768875_18087398071958799_7787372988267046898_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=MzA2MzY3NTE0MjUxMDkwNDMyNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=tPYnuy4FjgEQ7kNvwEA1Nng&_nc_oc=AdpkTA-wGbujCJMyvOUlRMtLmksVpLzgUFm02KBL7ZvCFXi6ApAxjZ_YvTiDKRI9VVY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=ysWdEw9DCccq0-B-W70eGA&_nc_tpa=Q5bMBQIiiHTEN460OCOu65x5fxf9KTHczsNZTYRs-zIDDp7KUz1NbuTJBLNF569CUIT1EKVuaD32EZGQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWDf-ef7uy5peni7ezk9l1x16atD-mncgFU57zZDzeOag&oe=6B2735AA",
+    "permalink": "https://www.instagram.com/p/CqEXFDWjP7W/",
+    "timestamp": "2023-03-21T22:42:39+0000",
+    "caption": "Im größten Skigebiet Aineck/Katschberg testeten wir die wohl längste Abfahrt der Alpen dir A1.\nSie lässt mit einer Länge von 5,6 km und einer Höhendifferenz von rund 1.100 m die Waden brennen, bietet aber auch Spaß bei einer unfairen Fahrtdauer von 10-15Min.\n16.02.2023\n\n#aineck #lungau #salzburgerla",
+    "place": "Katschberg/Katschberg-Aineck",
+    "crop_box": [
+      231,
+      590,
+      753,
+      998
+    ],
+    "question_image": "2026-12-15-question.jpg",
+    "question_story_id": "18138410755707817",
+    "question_published_at": "2026-12-15T14:38:34+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-15-reveal.jpg",
+    "reveal_story_id": "18151193851603866"
+  }
 }
