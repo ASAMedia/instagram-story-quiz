@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-16",
-  "round": 100,
-  "post_id": "18382437073010731",
-  "media_id": "18019403656727565",
-  "media_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/656752006_18115674253727565_4477540501779405828_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzE3NTEwNDQzNDkyMDM5ODk4MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=kLXUtDA00CUQ7kNvwFYHf0m&_nc_oc=AdrpsXQVuYYk3N_dz0F0CHGYjz8e__sjpDBHTGK6xynyfD8D1WGojJTaSDonxfogQYo&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Qt4WFbbGR71S-OzJhNVDtQ&_nc_tpa=Q5bMBQKtLc3RZCQ1u4mvovv1g1rq0gBuYljjMQyHM5g-tnhmc2QCfbNazVdPO7Akr2yCf_Uew14pkDZN&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUeBajgxFmvfuDf7EbcLwi3fWwrg4lJlZOtAMsa2x6iGg&oe=6B28150F",
-  "permalink": "https://www.instagram.com/p/CwQPKu0MSiw/",
-  "timestamp": "2023-08-22T16:32:46+0000",
-  "caption": "2023-07-10 Petrin Berg und Aussichtsturm, Prager Burg",
-  "place": "Prag",
-  "crop_box": [
-    40,
-    796,
-    754,
-    1354
-  ],
-  "question_image": "2026-12-16-question.jpg",
-  "question_story_id": "18087916157734170",
-  "question_published_at": "2026-12-16T08:55:15+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-16-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-16",
+    "round": 100,
+    "post_id": "18382437073010731",
+    "media_id": "18019403656727565",
+    "media_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/656752006_18115674253727565_4477540501779405828_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzE3NTEwNDQzNDkyMDM5ODk4MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=kLXUtDA00CUQ7kNvwFYHf0m&_nc_oc=AdrpsXQVuYYk3N_dz0F0CHGYjz8e__sjpDBHTGK6xynyfD8D1WGojJTaSDonxfogQYo&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Qt4WFbbGR71S-OzJhNVDtQ&_nc_tpa=Q5bMBQKtLc3RZCQ1u4mvovv1g1rq0gBuYljjMQyHM5g-tnhmc2QCfbNazVdPO7Akr2yCf_Uew14pkDZN&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUeBajgxFmvfuDf7EbcLwi3fWwrg4lJlZOtAMsa2x6iGg&oe=6B28150F",
+    "permalink": "https://www.instagram.com/p/CwQPKu0MSiw/",
+    "timestamp": "2023-08-22T16:32:46+0000",
+    "caption": "2023-07-10 Petrin Berg und Aussichtsturm, Prager Burg",
+    "place": "Prag",
+    "crop_box": [
+      40,
+      796,
+      754,
+      1354
+    ],
+    "question_image": "2026-12-16-question.jpg",
+    "question_story_id": "18087916157734170",
+    "question_published_at": "2026-12-16T08:55:15+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-16-reveal.jpg",
+    "reveal_story_id": "17871671400671911"
+  }
 }
