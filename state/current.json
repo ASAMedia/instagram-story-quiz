@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-18",
-  "round": 102,
-  "post_id": "17877792565014585",
-  "media_id": "17877792565014585",
-  "media_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/640087501_18565800763014585_4192059242462248223_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MTQ5NDI1NTY4NzY3NjI1OTE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=PzVMRUE0OaEQ7kNvwG55Laj&_nc_oc=AdonsvBlXAAjkjsuQ22vfSZ5IOLbIQDAWn5wg9N_DEl_VhbtE4yC6fZnnKxElMt8j5w&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=BD5PbuMETZ1XYeGc1p7YLA&_nc_tpa=Q5bMBQKN0Zzs_7Z2zSi4sBJTaH8xwbzRyDVg4eV1Oc8FQA934kjU29Ul_zxVnGnWxOwsoYt0wQHky7Ii&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQX1VSsjHAqSvGZmQOBrilnWqBsqLbitkq_wLGvB0tdNXQ&oe=6B2AFA07",
-  "permalink": "https://www.instagram.com/p/BS8qaGLjOtc/",
-  "timestamp": "2017-04-16T13:26:20+0000",
-  "caption": "Happy Easter to everybody out there in the world. \n#happyeastersunday #eastereggs #easterbunny #photoshop",
-  "place": "",
-  "crop_box": [
-    117,
-    179,
-    283,
-    308
-  ],
-  "question_image": "2026-12-18-question.jpg",
-  "question_story_id": "18121811777100883",
-  "question_published_at": "2026-12-18T12:29:05+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-18-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-18",
+    "round": 102,
+    "post_id": "17877792565014585",
+    "media_id": "17877792565014585",
+    "media_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/640087501_18565800763014585_4192059242462248223_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MTQ5NDI1NTY4NzY3NjI1OTE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=PzVMRUE0OaEQ7kNvwG55Laj&_nc_oc=AdonsvBlXAAjkjsuQ22vfSZ5IOLbIQDAWn5wg9N_DEl_VhbtE4yC6fZnnKxElMt8j5w&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=BD5PbuMETZ1XYeGc1p7YLA&_nc_tpa=Q5bMBQKN0Zzs_7Z2zSi4sBJTaH8xwbzRyDVg4eV1Oc8FQA934kjU29Ul_zxVnGnWxOwsoYt0wQHky7Ii&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQX1VSsjHAqSvGZmQOBrilnWqBsqLbitkq_wLGvB0tdNXQ&oe=6B2AFA07",
+    "permalink": "https://www.instagram.com/p/BS8qaGLjOtc/",
+    "timestamp": "2017-04-16T13:26:20+0000",
+    "caption": "Happy Easter to everybody out there in the world. \n#happyeastersunday #eastereggs #easterbunny #photoshop",
+    "place": "",
+    "crop_box": [
+      117,
+      179,
+      283,
+      308
+    ],
+    "question_image": "2026-12-18-question.jpg",
+    "question_story_id": "18121811777100883",
+    "question_published_at": "2026-12-18T12:29:05+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-18-reveal.jpg",
+    "reveal_story_id": "18092672276301613"
+  }
 }
