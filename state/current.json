@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-19",
-  "round": 103,
-  "post_id": "17954133346535986",
-  "media_id": "17909296784087579",
-  "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/650127402_18078934772087579_8959639020663733526_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MjcwMjUwNTcxMDU2MjgyNzQyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=v0rlE7MMrzUQ7kNvwFOMxw8&_nc_oc=AdrgkpigpqMje6kgXYWTf-uGEkqpYGsZ8nsxIsv0gXIfH3jW70AWTNb8SbWneSyJaTc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=1Nz-2gOcEI9S4lZeHq_EEA&_nc_tpa=Q5bMBQJEnpgurp32SdBjd2hOYX_xm3922cd9MQkeE4tZtHdeQhn7YWUeTb1_qjKPXkLyNBFh_ojj1dJc&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVnFCfJW3OR_-yq0MbDTpwGiwVlzT6Kw0qExyoW7LgKMA&oe=6B2C2894",
-  "permalink": "https://www.instagram.com/p/CWBOqFJjsfh/",
-  "timestamp": "2021-11-08T15:03:28+0000",
-  "caption": "*\n\n#egapark #egaparkerfurt #buga2021 #erfurt #erfurtcity #gartengestaltung  #gartenideen #entspannung #unterwegsimgarten #sonnenschein #tiere #erdmännchen #erdmännchenliebe #süßetiere #flauschig #niedlich #erfurterzoo #throwback \n\n@buga2021 @egaparkerfurt @erfurt_erleben @zooberlin",
-  "place": "egapark",
-  "crop_box": [
-    389,
-    284,
-    1109,
-    847
-  ],
-  "question_image": "2026-12-19-question.jpg",
-  "question_story_id": "18181399765486139",
-  "question_published_at": "2026-12-19T11:51:37+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-19-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-19",
+    "round": 103,
+    "post_id": "17954133346535986",
+    "media_id": "17909296784087579",
+    "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/650127402_18078934772087579_8959639020663733526_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MjcwMjUwNTcxMDU2MjgyNzQyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=v0rlE7MMrzUQ7kNvwFOMxw8&_nc_oc=AdrgkpigpqMje6kgXYWTf-uGEkqpYGsZ8nsxIsv0gXIfH3jW70AWTNb8SbWneSyJaTc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=1Nz-2gOcEI9S4lZeHq_EEA&_nc_tpa=Q5bMBQJEnpgurp32SdBjd2hOYX_xm3922cd9MQkeE4tZtHdeQhn7YWUeTb1_qjKPXkLyNBFh_ojj1dJc&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVnFCfJW3OR_-yq0MbDTpwGiwVlzT6Kw0qExyoW7LgKMA&oe=6B2C2894",
+    "permalink": "https://www.instagram.com/p/CWBOqFJjsfh/",
+    "timestamp": "2021-11-08T15:03:28+0000",
+    "caption": "*\n\n#egapark #egaparkerfurt #buga2021 #erfurt #erfurtcity #gartengestaltung  #gartenideen #entspannung #unterwegsimgarten #sonnenschein #tiere #erdmännchen #erdmännchenliebe #süßetiere #flauschig #niedlich #erfurterzoo #throwback \n\n@buga2021 @egaparkerfurt @erfurt_erleben @zooberlin",
+    "place": "egapark",
+    "crop_box": [
+      389,
+      284,
+      1109,
+      847
+    ],
+    "question_image": "2026-12-19-question.jpg",
+    "question_story_id": "18181399765486139",
+    "question_published_at": "2026-12-19T11:51:37+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-19-reveal.jpg",
+    "reveal_story_id": "18113152664194125"
+  }
 }
