@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-20",
-  "round": 104,
-  "post_id": "18059665285334291",
-  "media_id": "17937355784462232",
-  "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/654505191_18086077820462232_2430726515847871949_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MjkyMTM3MjUxMzI5NTIxMDgwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=3OIQCek-UgQQ7kNvwGnyWqS&_nc_oc=Adommom-5MBVNAJLMRbsr9ngOcS8SphzqMvJbr1SSb0l81EEv30PV0CYdGNcYIF-TpM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HJTxI4utcPwlBfsdumGbuA&_nc_tpa=Q5bMBQIlUPMEGeyJp99x-R7qDTuR_yT9HbYTyH2tFKILCrzNS23DeYne6QAu3SyRZe-cudVdvFEHGJNX&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXVprsyeFKvhi9b3O9wfTyCVWRyewW1ZOUbqglVl7KmBw&oe=6B2D9EFC",
-  "permalink": "https://www.instagram.com/p/CiKzNQ_DiXt/",
-  "timestamp": "2022-09-06T14:32:44+0000",
-  "caption": "Heute mal wieder ein Lostplace Post.\nDie Trasse wurde in den 1930er Jahren angelegt. Sie verläuft teils durch Tunnel, teils kommt sie ans Tageslicht. Es gab Pläne, ein unterirdisches Kriegskrankenhaus mit Bahnanschluss einzurichten. Ein Raum dafür wurde bereits in den Berg gesprengt, aber nach Ende ",
-  "place": "Stockholm",
-  "crop_box": [
-    702,
-    20,
-    1320,
-    503
-  ],
-  "question_image": "2026-12-20-question.jpg",
-  "question_story_id": "18123458794811361",
-  "question_published_at": "2026-12-20T11:57:02+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-20-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-20",
+    "round": 104,
+    "post_id": "18059665285334291",
+    "media_id": "17937355784462232",
+    "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/654505191_18086077820462232_2430726515847871949_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MjkyMTM3MjUxMzI5NTIxMDgwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=3OIQCek-UgQQ7kNvwGnyWqS&_nc_oc=Adommom-5MBVNAJLMRbsr9ngOcS8SphzqMvJbr1SSb0l81EEv30PV0CYdGNcYIF-TpM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HJTxI4utcPwlBfsdumGbuA&_nc_tpa=Q5bMBQIlUPMEGeyJp99x-R7qDTuR_yT9HbYTyH2tFKILCrzNS23DeYne6QAu3SyRZe-cudVdvFEHGJNX&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXVprsyeFKvhi9b3O9wfTyCVWRyewW1ZOUbqglVl7KmBw&oe=6B2D9EFC",
+    "permalink": "https://www.instagram.com/p/CiKzNQ_DiXt/",
+    "timestamp": "2022-09-06T14:32:44+0000",
+    "caption": "Heute mal wieder ein Lostplace Post.\nDie Trasse wurde in den 1930er Jahren angelegt. Sie verläuft teils durch Tunnel, teils kommt sie ans Tageslicht. Es gab Pläne, ein unterirdisches Kriegskrankenhaus mit Bahnanschluss einzurichten. Ein Raum dafür wurde bereits in den Berg gesprengt, aber nach Ende ",
+    "place": "Stockholm",
+    "crop_box": [
+      702,
+      20,
+      1320,
+      503
+    ],
+    "question_image": "2026-12-20-question.jpg",
+    "question_story_id": "18123458794811361",
+    "question_published_at": "2026-12-20T11:57:02+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-20-reveal.jpg",
+    "reveal_story_id": "18205435147388748"
+  }
 }
