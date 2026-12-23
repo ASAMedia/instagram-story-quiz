@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-23",
-  "round": 107,
-  "post_id": "17933790707069692",
-  "media_id": "17917583507494954",
-  "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/652798476_18101288153494954_3673213555433051988_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mjc5NTk5NTU3MjMwOTI2NzU2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=IN_tzFrJ4cYQ7kNvwE4bGSV&_nc_oc=Adr7XnEwpa2xMSFnNe9sFCbs7S_o_nWZjonocccji_oKAywDnwMQ7Se1EHIDa8-_RDQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0Sk6838gBq8gWhx3rxhMrA&_nc_tpa=Q5bMBQLkkIXrslHUI9EgM0hBxIEwla_59yKGHr-u4dc_KfMH2k6I3gHgCo9rW7b7xevX-HSAO4gINWy_&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXJX7tN3KfJX5Mkc3vhd-9uRO5IVIqikgNAE2xGvpsnBw&oe=6B31B5C4",
-  "permalink": "https://www.instagram.com/p/CbNXynwDRjh/",
-  "timestamp": "2022-03-17T14:51:08+0000",
-  "caption": "*\n\n#schmiedefeld #skiabfahrt #thueringerwald #schmiedefeldamrennsteig #langlauf #skifahren #abfahrtski #aufgehtsabgehts #blauerhimmel #schneelandschaft #alpenliebe",
-  "place": "Winterwelt Schmiedefeld",
-  "crop_box": [
-    93,
-    7,
-    915,
-    650
-  ],
-  "question_image": "2026-12-23-question.jpg",
-  "question_story_id": "18150022897589775",
-  "question_published_at": "2026-12-23T13:33:49+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-23-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-23",
+    "round": 107,
+    "post_id": "17933790707069692",
+    "media_id": "17917583507494954",
+    "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/652798476_18101288153494954_3673213555433051988_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mjc5NTk5NTU3MjMwOTI2NzU2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=IN_tzFrJ4cYQ7kNvwE4bGSV&_nc_oc=Adr7XnEwpa2xMSFnNe9sFCbs7S_o_nWZjonocccji_oKAywDnwMQ7Se1EHIDa8-_RDQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0Sk6838gBq8gWhx3rxhMrA&_nc_tpa=Q5bMBQLkkIXrslHUI9EgM0hBxIEwla_59yKGHr-u4dc_KfMH2k6I3gHgCo9rW7b7xevX-HSAO4gINWy_&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXJX7tN3KfJX5Mkc3vhd-9uRO5IVIqikgNAE2xGvpsnBw&oe=6B31B5C4",
+    "permalink": "https://www.instagram.com/p/CbNXynwDRjh/",
+    "timestamp": "2022-03-17T14:51:08+0000",
+    "caption": "*\n\n#schmiedefeld #skiabfahrt #thueringerwald #schmiedefeldamrennsteig #langlauf #skifahren #abfahrtski #aufgehtsabgehts #blauerhimmel #schneelandschaft #alpenliebe",
+    "place": "Winterwelt Schmiedefeld",
+    "crop_box": [
+      93,
+      7,
+      915,
+      650
+    ],
+    "question_image": "2026-12-23-question.jpg",
+    "question_story_id": "18150022897589775",
+    "question_published_at": "2026-12-23T13:33:49+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-23-reveal.jpg",
+    "reveal_story_id": "18021251036992736"
+  }
 }
