@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-23",
-    "round": 107,
-    "post_id": "17933790707069692",
-    "media_id": "17917583507494954",
-    "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/652798476_18101288153494954_3673213555433051988_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mjc5NTk5NTU3MjMwOTI2NzU2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=IN_tzFrJ4cYQ7kNvwE4bGSV&_nc_oc=Adr7XnEwpa2xMSFnNe9sFCbs7S_o_nWZjonocccji_oKAywDnwMQ7Se1EHIDa8-_RDQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=0Sk6838gBq8gWhx3rxhMrA&_nc_tpa=Q5bMBQLkkIXrslHUI9EgM0hBxIEwla_59yKGHr-u4dc_KfMH2k6I3gHgCo9rW7b7xevX-HSAO4gINWy_&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXJX7tN3KfJX5Mkc3vhd-9uRO5IVIqikgNAE2xGvpsnBw&oe=6B31B5C4",
-    "permalink": "https://www.instagram.com/p/CbNXynwDRjh/",
-    "timestamp": "2022-03-17T14:51:08+0000",
-    "caption": "*\n\n#schmiedefeld #skiabfahrt #thueringerwald #schmiedefeldamrennsteig #langlauf #skifahren #abfahrtski #aufgehtsabgehts #blauerhimmel #schneelandschaft #alpenliebe",
-    "place": "Winterwelt Schmiedefeld",
-    "crop_box": [
-      93,
-      7,
-      915,
-      650
-    ],
-    "question_image": "2026-12-23-question.jpg",
-    "question_story_id": "18150022897589775",
-    "question_published_at": "2026-12-23T13:33:49+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-23-reveal.jpg",
-    "reveal_story_id": "18021251036992736"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-24",
+  "round": 108,
+  "post_id": "17970569747390068",
+  "media_id": "18098318947316830",
+  "media_url": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/657049069_18190230031316830_7295058396515637356_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzE4OTU2MjAxNzUxNzI5MDU4MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=EQDlmX6glx8Q7kNvwFPdQkx&_nc_oc=AdoxomJb_OuRu3x9CQaFyMX2rRtW_CxlA1lYVR5bHaANY0MxyoOobK6ixj-GIY37K28&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=i4-uqq1oR2yK-XAFgqbrxQ&_nc_tpa=Q5bMBQLPXtmTreg7tsa-BJCEnJCkgxN1GWCg3vywNWQ-HzrksVckXXQdbPX76-nWC-ZPG37b2NzApziX&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXq1sigmBfe-nNHc_GPG1ZtotjZi2Xhj6OuZf6A2cfNCA&oe=6B32DBB4",
+  "permalink": "https://www.instagram.com/p/CxDmcMXMjKn/",
+  "timestamp": "2023-09-11T15:17:24+0000",
+  "caption": "2023-07-20-22 Anreise nach Zell und Wanderung auf die Schmittenhöhe und angrenzende Berge.",
+  "place": "Zell am See",
+  "crop_box": [
+    345,
+    276,
+    1073,
+    845
+  ],
+  "question_image": "2026-12-24-question.jpg"
 }
