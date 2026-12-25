@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-24",
-    "round": 108,
-    "post_id": "17970569747390068",
-    "media_id": "18098318947316830",
-    "media_url": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/657049069_18190230031316830_7295058396515637356_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzE4OTU2MjAxNzUxNzI5MDU4MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=EQDlmX6glx8Q7kNvwFPdQkx&_nc_oc=AdoxomJb_OuRu3x9CQaFyMX2rRtW_CxlA1lYVR5bHaANY0MxyoOobK6ixj-GIY37K28&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=i4-uqq1oR2yK-XAFgqbrxQ&_nc_tpa=Q5bMBQLPXtmTreg7tsa-BJCEnJCkgxN1GWCg3vywNWQ-HzrksVckXXQdbPX76-nWC-ZPG37b2NzApziX&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXq1sigmBfe-nNHc_GPG1ZtotjZi2Xhj6OuZf6A2cfNCA&oe=6B32DBB4",
-    "permalink": "https://www.instagram.com/p/CxDmcMXMjKn/",
-    "timestamp": "2023-09-11T15:17:24+0000",
-    "caption": "2023-07-20-22 Anreise nach Zell und Wanderung auf die Schmittenhöhe und angrenzende Berge.",
-    "place": "Zell am See",
-    "crop_box": [
-      345,
-      276,
-      1073,
-      845
-    ],
-    "question_image": "2026-12-24-question.jpg",
-    "question_story_id": "17987320049912306",
-    "question_published_at": "2026-12-24T13:40:37+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-24-reveal.jpg",
-    "reveal_story_id": "18087424958345528"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-25",
+  "round": 109,
+  "post_id": "17844954026697365",
+  "media_id": "17844954026697365",
+  "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/618735077_18002926859697365_1530487727576162397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MjczODY5NjgyOTIyNjc5NDg2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=Uf5FIjv8JKQQ7kNvwE_ED60&_nc_oc=AdrScYz0wrn7S7pMsHMcivIb918qOXBgLy0c2G3BNsCeGNjPYMIrvZAq4nvz2TrfGck&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=1Q0T2cOhhAZ9P41qKlUB1Q&_nc_tpa=Q5bMBQJXNM2esjWhuwZ8Do6IT0bhPcrvDL4YOS_x9Or12N6i2EZ5OWaGB2JjpWhEbBSeCQ64sc-fEPAa&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV742NgevilwuNsqxlUcj7CnDzXeDZdMQXL1Av9KTpYvQ&oe=6B3451B0",
+  "permalink": "https://www.instagram.com/p/CYBzkGFjT9w/",
+  "timestamp": "2021-12-28T13:28:45+0000",
+  "caption": "Nacht über Jena\n\n#jena #lichtstadtjena #jenaparadies #jenacity #jenaliebe #lichtimdunkeln #lichterliebe #lichtundschatten #nachtfotografie #nachtwirds #nachteule #thueringen_entdecken #thueringen #thueringenentdecken",
+  "place": "Jena",
+  "crop_box": [
+    202,
+    938,
+    1026,
+    1582
+  ],
+  "question_image": "2026-12-25-question.jpg"
 }
