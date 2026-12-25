@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-25",
-  "round": 109,
-  "post_id": "17844954026697365",
-  "media_id": "17844954026697365",
-  "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/618735077_18002926859697365_1530487727576162397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MjczODY5NjgyOTIyNjc5NDg2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=Uf5FIjv8JKQQ7kNvwE_ED60&_nc_oc=AdrScYz0wrn7S7pMsHMcivIb918qOXBgLy0c2G3BNsCeGNjPYMIrvZAq4nvz2TrfGck&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=1Q0T2cOhhAZ9P41qKlUB1Q&_nc_tpa=Q5bMBQJXNM2esjWhuwZ8Do6IT0bhPcrvDL4YOS_x9Or12N6i2EZ5OWaGB2JjpWhEbBSeCQ64sc-fEPAa&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV742NgevilwuNsqxlUcj7CnDzXeDZdMQXL1Av9KTpYvQ&oe=6B3451B0",
-  "permalink": "https://www.instagram.com/p/CYBzkGFjT9w/",
-  "timestamp": "2021-12-28T13:28:45+0000",
-  "caption": "Nacht über Jena\n\n#jena #lichtstadtjena #jenaparadies #jenacity #jenaliebe #lichtimdunkeln #lichterliebe #lichtundschatten #nachtfotografie #nachtwirds #nachteule #thueringen_entdecken #thueringen #thueringenentdecken",
-  "place": "Jena",
-  "crop_box": [
-    202,
-    938,
-    1026,
-    1582
-  ],
-  "question_image": "2026-12-25-question.jpg",
-  "question_story_id": "18109936622371905",
-  "question_published_at": "2026-12-25T13:30:58+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-25-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-25",
+    "round": 109,
+    "post_id": "17844954026697365",
+    "media_id": "17844954026697365",
+    "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/618735077_18002926859697365_1530487727576162397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MjczODY5NjgyOTIyNjc5NDg2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=Uf5FIjv8JKQQ7kNvwE_ED60&_nc_oc=AdrScYz0wrn7S7pMsHMcivIb918qOXBgLy0c2G3BNsCeGNjPYMIrvZAq4nvz2TrfGck&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=1Q0T2cOhhAZ9P41qKlUB1Q&_nc_tpa=Q5bMBQJXNM2esjWhuwZ8Do6IT0bhPcrvDL4YOS_x9Or12N6i2EZ5OWaGB2JjpWhEbBSeCQ64sc-fEPAa&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV742NgevilwuNsqxlUcj7CnDzXeDZdMQXL1Av9KTpYvQ&oe=6B3451B0",
+    "permalink": "https://www.instagram.com/p/CYBzkGFjT9w/",
+    "timestamp": "2021-12-28T13:28:45+0000",
+    "caption": "Nacht über Jena\n\n#jena #lichtstadtjena #jenaparadies #jenacity #jenaliebe #lichtimdunkeln #lichterliebe #lichtundschatten #nachtfotografie #nachtwirds #nachteule #thueringen_entdecken #thueringen #thueringenentdecken",
+    "place": "Jena",
+    "crop_box": [
+      202,
+      938,
+      1026,
+      1582
+    ],
+    "question_image": "2026-12-25-question.jpg",
+    "question_story_id": "18109936622371905",
+    "question_published_at": "2026-12-25T13:30:58+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-25-reveal.jpg",
+    "reveal_story_id": "18145895161529257"
+  }
 }
