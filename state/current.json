@@ -1,5 +1,5 @@
 {
-  "stage": "question_prepared",
+  "stage": "question_published",
   "date": "2026-12-26",
   "round": 110,
   "post_id": "17875247407009975",
@@ -15,5 +15,7 @@
     822,
     953
   ],
-  "question_image": "2026-12-26-question.jpg"
+  "question_image": "2026-12-26-question.jpg",
+  "question_story_id": "18038380511913349",
+  "question_published_at": "2026-12-26T12:50:13+0000"
 }
