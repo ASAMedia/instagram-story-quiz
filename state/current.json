@@ -1,30 +1,19 @@
 {
-  "stage": "idle",
-  "last": {
-    "stage": "reveal_prepared",
-    "date": "2026-12-27",
-    "round": 111,
-    "post_id": "17854285747160724",
-    "media_id": "17854285747160724",
-    "media_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/623295959_18359321980160724_93683826649912377_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MTQ5NjkyMTkyNzE4ODQ3MDIxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=g6UzZFJwGKcQ7kNvwFcYgCr&_nc_oc=AdqvpyCGjeS_Tk6zc2gOv0thuz__bcA6jxWn5JohEkX4c-JFC2n2rVeqMzslTxcW4bM&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=GgATLAB1jIt6l7rg2OcVDw&_nc_tpa=Q5bMBQLAxkSFkX8Hz_RSgfwSosMHjvtFJ00eF5EfrBdZaKfNgTeAa8dMebDP1Z28Iy8l8EylX_bJvE3K&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYTLk690URnqzFriLx6s0DGb6uhww-NuCpuW57O_nhkfw&oe=6B36D327",
-    "permalink": "https://www.instagram.com/p/BTGIo_Oj9nJ/",
-    "timestamp": "2017-04-20T05:43:41+0000",
-    "caption": "\"People don't notice whether it's winter or summer when they're happy.\"\nAnton Chekhov\n#südtirol #altoadige #stilfserjoch #suldental",
-    "place": "",
-    "crop_box": [
-      384,
-      407,
-      836,
-      760
-    ],
-    "question_image": "2026-12-27-question.jpg",
-    "question_story_id": "18139593373830586",
-    "question_published_at": "2026-12-27T13:00:49+0000",
-    "answers": {
-      "total": 0,
-      "correct": 0
-    },
-    "reveal_image": "2026-12-27-reveal.jpg",
-    "reveal_story_id": "18171282454496141"
-  }
+  "stage": "question_prepared",
+  "date": "2026-12-28",
+  "round": 112,
+  "post_id": "17952089512650848",
+  "media_id": "17952089512650848",
+  "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/624705696_18111570850650848_8709056936616856062_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mjc2NzY2MzI3Mjk0OTYyOTMyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=vdWIiQe8EkMQ7kNvwHLw_cb&_nc_oc=AdpSF2ciUG4vtLiQzHKsFnOiNpKbSDdHS1Hd7JDRkF5mTu0eTnXQJAsZTBGfzJJpIxE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=UqmJMSOtY5AfVOt0KzfkeQ&_nc_tpa=Q5bMBQKJwMlJlSy9tAK85Arg22AJ9hUmxP72z3wmlTmHzfjt4BaB9JgWnulAw8WQar9LINMjoROsIpkq&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbGuWdY4azwayvw7pAVBfj0jHxE40hNrsM8YUgtH7vlTg&oe=6B384E3E",
+  "permalink": "https://www.instagram.com/p/CZotxVCDsGJ/",
+  "timestamp": "2022-02-06T12:39:54+0000",
+  "caption": "*\n\n#rofan #maurachamachensee #achensee #achenseetirol #skiurlaubösterreich #skifahren #abfahrtski #aufgehtsabgehts #wolkenhimmel #schneelandschaft #alpenliebe #tirol #tourengehen #seilbahn #dronenfotografie #djimavicair2",
+  "place": "Achensee, Tirol, Austria",
+  "crop_box": [
+    468,
+    251,
+    1025,
+    686
+  ],
+  "question_image": "2026-12-28-question.jpg"
 }
