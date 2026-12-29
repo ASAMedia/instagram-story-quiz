@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-28",
-  "round": 112,
-  "post_id": "17952089512650848",
-  "media_id": "17952089512650848",
-  "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/624705696_18111570850650848_8709056936616856062_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mjc2NzY2MzI3Mjk0OTYyOTMyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=vdWIiQe8EkMQ7kNvwHLw_cb&_nc_oc=AdpSF2ciUG4vtLiQzHKsFnOiNpKbSDdHS1Hd7JDRkF5mTu0eTnXQJAsZTBGfzJJpIxE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=UqmJMSOtY5AfVOt0KzfkeQ&_nc_tpa=Q5bMBQKJwMlJlSy9tAK85Arg22AJ9hUmxP72z3wmlTmHzfjt4BaB9JgWnulAw8WQar9LINMjoROsIpkq&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbGuWdY4azwayvw7pAVBfj0jHxE40hNrsM8YUgtH7vlTg&oe=6B384E3E",
-  "permalink": "https://www.instagram.com/p/CZotxVCDsGJ/",
-  "timestamp": "2022-02-06T12:39:54+0000",
-  "caption": "*\n\n#rofan #maurachamachensee #achensee #achenseetirol #skiurlaubösterreich #skifahren #abfahrtski #aufgehtsabgehts #wolkenhimmel #schneelandschaft #alpenliebe #tirol #tourengehen #seilbahn #dronenfotografie #djimavicair2",
-  "place": "Achensee, Tirol, Austria",
-  "crop_box": [
-    468,
-    251,
-    1025,
-    686
-  ],
-  "question_image": "2026-12-28-question.jpg",
-  "question_story_id": "18393789223232809",
-  "question_published_at": "2026-12-28T16:16:23+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-28-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-28",
+    "round": 112,
+    "post_id": "17952089512650848",
+    "media_id": "17952089512650848",
+    "media_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/624705696_18111570850650848_8709056936616856062_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mjc2NzY2MzI3Mjk0OTYyOTMyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=vdWIiQe8EkMQ7kNvwHLw_cb&_nc_oc=AdpSF2ciUG4vtLiQzHKsFnOiNpKbSDdHS1Hd7JDRkF5mTu0eTnXQJAsZTBGfzJJpIxE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=UqmJMSOtY5AfVOt0KzfkeQ&_nc_tpa=Q5bMBQKJwMlJlSy9tAK85Arg22AJ9hUmxP72z3wmlTmHzfjt4BaB9JgWnulAw8WQar9LINMjoROsIpkq&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbGuWdY4azwayvw7pAVBfj0jHxE40hNrsM8YUgtH7vlTg&oe=6B384E3E",
+    "permalink": "https://www.instagram.com/p/CZotxVCDsGJ/",
+    "timestamp": "2022-02-06T12:39:54+0000",
+    "caption": "*\n\n#rofan #maurachamachensee #achensee #achenseetirol #skiurlaubösterreich #skifahren #abfahrtski #aufgehtsabgehts #wolkenhimmel #schneelandschaft #alpenliebe #tirol #tourengehen #seilbahn #dronenfotografie #djimavicair2",
+    "place": "Achensee, Tirol, Austria",
+    "crop_box": [
+      468,
+      251,
+      1025,
+      686
+    ],
+    "question_image": "2026-12-28-question.jpg",
+    "question_story_id": "18393789223232809",
+    "question_published_at": "2026-12-28T16:16:23+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-28-reveal.jpg",
+    "reveal_story_id": "17996659824084947"
+  }
 }
