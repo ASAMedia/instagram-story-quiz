@@ -1,26 +1,30 @@
 {
-  "stage": "reveal_prepared",
-  "date": "2026-12-29",
-  "round": 113,
-  "post_id": "18284715088064259",
-  "media_id": "18284715088064259",
-  "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/639504196_18550870003064259_1374110617653878871_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MjgxMTIzODcwODg1MzY4MzIwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=S5wwW1uMCykQ7kNvwHJSQfM&_nc_oc=AdoukCGA3uJquig4KpuzEscEOiaQeJWv4KWK_SqCMkga1Ysn5PKeB04Ksw9Xa6tW9SQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Y4mCFsnYNOFOankc_pJsaQ&_nc_tpa=Q5bMBQLuxwkJNOqRRPsTirCmXpGd1njavsWQUZYSNzcLZafNiRY0i8VJsDlzUrmp_2cPPXH8kEwkwBnV&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaHGCM6Z-dF0a3_6FKk__Wcb5JjnLQQN_wEQVELgI7G5A&oe=6B399D72",
-  "permalink": "https://www.instagram.com/p/CcDhrYMDTQI/",
-  "timestamp": "2022-04-07T15:36:30+0000",
-  "caption": "Skigebiet Karwendel, Pertisau \nAchensee - Tirol - Austria\nAufgenommen Anfang März \n\n#pertisauamachensee #karwendelbahn #achenkirch #achensee #achenseetirol #maurachamachensee  #rofanspitze #achenseetirol #skiurlaubösterreich #skifahren #abfahrtski #aufgehtsabgehts #blauerhimmel #schneelandschaft #al",
-  "place": "Achensee, Tirol, Austria",
-  "crop_box": [
-    389,
-    531,
-    1178,
-    1148
-  ],
-  "question_image": "2026-12-29-question.jpg",
-  "question_story_id": "18105196562213965",
-  "question_published_at": "2026-12-29T14:53:50+0000",
-  "answers": {
-    "total": 0,
-    "correct": 0
-  },
-  "reveal_image": "2026-12-29-reveal.jpg"
+  "stage": "idle",
+  "last": {
+    "stage": "reveal_prepared",
+    "date": "2026-12-29",
+    "round": 113,
+    "post_id": "18284715088064259",
+    "media_id": "18284715088064259",
+    "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/639504196_18550870003064259_1374110617653878871_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MjgxMTIzODcwODg1MzY4MzIwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=S5wwW1uMCykQ7kNvwHJSQfM&_nc_oc=AdoukCGA3uJquig4KpuzEscEOiaQeJWv4KWK_SqCMkga1Ysn5PKeB04Ksw9Xa6tW9SQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Y4mCFsnYNOFOankc_pJsaQ&_nc_tpa=Q5bMBQLuxwkJNOqRRPsTirCmXpGd1njavsWQUZYSNzcLZafNiRY0i8VJsDlzUrmp_2cPPXH8kEwkwBnV&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaHGCM6Z-dF0a3_6FKk__Wcb5JjnLQQN_wEQVELgI7G5A&oe=6B399D72",
+    "permalink": "https://www.instagram.com/p/CcDhrYMDTQI/",
+    "timestamp": "2022-04-07T15:36:30+0000",
+    "caption": "Skigebiet Karwendel, Pertisau \nAchensee - Tirol - Austria\nAufgenommen Anfang März \n\n#pertisauamachensee #karwendelbahn #achenkirch #achensee #achenseetirol #maurachamachensee  #rofanspitze #achenseetirol #skiurlaubösterreich #skifahren #abfahrtski #aufgehtsabgehts #blauerhimmel #schneelandschaft #al",
+    "place": "Achensee, Tirol, Austria",
+    "crop_box": [
+      389,
+      531,
+      1178,
+      1148
+    ],
+    "question_image": "2026-12-29-question.jpg",
+    "question_story_id": "18105196562213965",
+    "question_published_at": "2026-12-29T14:53:50+0000",
+    "answers": {
+      "total": 0,
+      "correct": 0
+    },
+    "reveal_image": "2026-12-29-reveal.jpg",
+    "reveal_story_id": "18140052202742589"
+  }
 }
